@@ -1,6 +1,6 @@
 # Africa Weather
 
-A responsive, installable weather web app covering all 54 African countries. Pick a country and see live weather for its cities, search for any other town or village, and watch the background and animation change to match the real conditions.
+A responsive, installable weather web app covering all 54 African countries. Pick a country and see live weather for its cities, search for any other town or village, or tap "Near Me" to see the weather where you are. The background and animation change to match the real conditions.
 
 **Live demo:** [https://africancountriesweather.vercel.app/](https://africancountriesweather.vercel.app/)
 
@@ -9,13 +9,13 @@ A responsive, installable weather web app covering all 54 African countries. Pic
 - All 54 African countries, grouped by region: Southern Africa (SADC), North Africa, West Africa, East Africa and Central Africa
 - More than 800 built-in cities and towns, including smaller places such as Chimanimani (Zimbabwe)
 - Weather cards for every listed city in the selected country, loaded with a single API request
-- Search box for any town, city or village in Africa, whichever country is selected (uses the Open-Meteo geocoding API), so places not in the built-in list still work
+- Search box for any town, city or village in Africa, whichever country is selected, so places not in the built-in list still work
+- "Near Me" button that uses your device location and shows the name of your town or city
 - Click any city card to open its full weather view
 - Current temperature, rain, wind speed and humidity
+- Accurate sky conditions based on real cloud cover: Sunny, Mostly Sunny, Partly Cloudy, Mostly Cloudy and Cloudy, each with a matching icon
 - Hourly forecast for today and a 7-day forecast
 - Animated weather backgrounds: sunny, cloudy, rain, drizzle, fog, snow and thunderstorm
-- "Near Me" button that uses your device location
-- Farming tip based on current conditions (for example, whether to water crops)
 - Light and dark mode
 - Progressive Web App: installable on phone or desktop, with an offline demo mode
 - Mobile friendly layout with hamburger navigation
@@ -26,6 +26,7 @@ A responsive, installable weather web app covering all 54 African countries. Pic
 - CSS3 (Flexbox, Grid, animations, media queries)
 - Vanilla JavaScript (no frameworks)
 - [Open-Meteo API](https://open-meteo.com/) for live weather data and place search (no API key required)
+- [BigDataCloud](https://www.bigdatacloud.com/) free reverse geocoding to turn your coordinates into a place name
 - Service Worker and Web App Manifest for PWA support
 
 ## Project Structure
@@ -72,8 +73,10 @@ Africa-Weather/
 
 - `script.js` holds a `DATA` object mapping each country code to its cities and coordinates.
 - Selecting a country fills the city dropdown and requests current weather for all of that country's cities in one Open-Meteo call.
-- Selecting a city requests current conditions, hourly data and a 7-day forecast, then updates the background, animation and farming tip.
+- Selecting a city requests current conditions, hourly data and a 7-day forecast, then updates the background and animation.
+- The sky label (Sunny, Partly Cloudy, Mostly Cloudy and so on) is worked out from the cloud cover percentage, so it matches what you see outside.
 - The search box queries the Open-Meteo geocoding API, keeps only African places, lists matches from the selected country first, and shows the weather for the place you pick.
+- "Near Me" reads your location with the browser Geolocation API, looks up the place name, and falls back to the nearest listed city if the lookup fails. Location accuracy depends on your device: phones with GPS are accurate, while laptops may be off by several kilometres.
 - If the network is unavailable, the app falls back to an offline demo view and the service worker serves cached files.
 
 ## Adding More Cities
@@ -91,9 +94,10 @@ ZW: [
 
 All images in the `imgs/` folder (logo, page background and the weather backgrounds for sunny, cloudy, rain, drizzle, fog, snow and thunderstorm) were generated with Meta AI.
 
-## Data Source
+## Data Sources
 
-Weather data is provided by [Open-Meteo](https://open-meteo.com/), which is free for non-commercial use.
+- Weather data and place search: [Open-Meteo](https://open-meteo.com/), free for non-commercial use
+- Reverse geocoding for "Near Me": [BigDataCloud](https://www.bigdatacloud.com/)
 
 ## Deployment
 
