@@ -2,6 +2,8 @@
 
 A responsive, installable weather web app covering all 54 African countries. Pick a country and see live weather for its cities, search for any other town or village, and watch the background and animation change to match the real conditions.
 
+**Live demo:** [https://africancountriesweather.vercel.app/](https://africancountriesweather.vercel.app/)
+
 ## Features
 
 - All 54 African countries, grouped by region: Southern Africa (SADC), North Africa, West Africa, East Africa and Central Africa
@@ -95,7 +97,7 @@ Weather data is provided by [Open-Meteo](https://open-meteo.com/), which is free
 
 ## Deployment
 
-The project is static, so it can be hosted on GitHub Pages, Vercel or Netlify with no build step. Host it at the root of a domain so the manifest and service worker paths (`/index.html`, `/imgs/...`) resolve correctly.
+The project is static, so it can be hosted on GitHub Pages, Vercel or Netlify with no build step. The live version is deployed on Vercel at [africancountriesweather.vercel.app](https://africancountriesweather.vercel.app/). Host it at the root of a domain so the manifest and service worker paths (`/index.html`, `/imgs/...`) resolve correctly.
 
 ## Author
 
