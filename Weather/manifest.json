@@ -1,7 +1,7 @@
 {
-  "name": "SADC Weather",
-  "short_name": "SADC Weather",
-  "description": "Live weather for all SADC countries",
+  "name": "Africa Weather",
+  "short_name": "Africa Weather",
+  "description": "Live weather for all 54 African countries",
   "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",

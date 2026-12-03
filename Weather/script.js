@@ -454,11 +454,515 @@ const DATA = {
     ["Nioumachoua", -12.33, 43.69],
     ["Moya", -12.3, 44.3],
   ],
+  DZ: [
+    ["Algiers", 36.75, 3.06],
+    ["Oran", 35.7, -0.63],
+    ["Constantine", 36.37, 6.61],
+    ["Annaba", 36.9, 7.77],
+    ["Blida", 36.47, 2.83],
+    ["Batna", 35.56, 6.17],
+    ["Setif", 36.19, 5.41],
+    ["Tamanrasset", 22.79, 5.53],
+    ["Ghardaia", 32.49, 3.67],
+    ["Bejaia", 36.75, 5.06],
+    ["Tlemcen", 34.88, -1.32],
+    ["Biskra", 34.85, 5.73],
+  ],
+  EG: [
+    ["Cairo", 30.04, 31.24],
+    ["Alexandria", 31.2, 29.92],
+    ["Giza", 30.01, 31.21],
+    ["Luxor", 25.69, 32.64],
+    ["Aswan", 24.09, 32.9],
+    ["Port Said", 31.27, 32.3],
+    ["Suez", 29.97, 32.55],
+    ["Hurghada", 27.26, 33.81],
+    ["Sharm El Sheikh", 27.91, 34.33],
+    ["Tanta", 30.79, 31.0],
+    ["Mansoura", 31.04, 31.38],
+    ["Asyut", 27.18, 31.18],
+    ["Marsa Matruh", 31.35, 27.24],
+  ],
+  LY: [
+    ["Tripoli", 32.89, 13.19],
+    ["Benghazi", 32.12, 20.07],
+    ["Misrata", 32.38, 15.09],
+    ["Sabha", 27.04, 14.43],
+    ["Tobruk", 32.08, 23.96],
+    ["Sirte", 31.21, 16.59],
+    ["Zawiya", 32.76, 12.73],
+    ["Al Bayda", 32.76, 21.76],
+    ["Ghat", 24.96, 10.17],
+    ["Kufra", 24.2, 23.3],
+  ],
+  MA: [
+    ["Rabat", 34.02, -6.84],
+    ["Casablanca", 33.57, -7.59],
+    ["Marrakesh", 31.63, -8.01],
+    ["Fes", 34.03, -5.0],
+    ["Tangier", 35.76, -5.83],
+    ["Agadir", 30.43, -9.6],
+    ["Meknes", 33.89, -5.55],
+    ["Oujda", 34.68, -1.91],
+    ["Tetouan", 35.57, -5.37],
+    ["Laayoune", 27.15, -13.2],
+    ["Ouarzazate", 30.92, -6.89],
+    ["Essaouira", 31.51, -9.77],
+    ["Chefchaouen", 35.17, -5.27],
+  ],
+  TN: [
+    ["Tunis", 36.81, 10.18],
+    ["Sfax", 34.74, 10.76],
+    ["Sousse", 35.83, 10.64],
+    ["Kairouan", 35.68, 10.1],
+    ["Bizerte", 37.27, 9.87],
+    ["Gabes", 33.88, 10.1],
+    ["Tozeur", 33.92, 8.13],
+    ["Djerba", 33.81, 10.86],
+    ["Monastir", 35.78, 10.83],
+    ["Tataouine", 32.93, 10.45],
+  ],
+  SD: [
+    ["Khartoum", 15.5, 32.56],
+    ["Omdurman", 15.64, 32.48],
+    ["Port Sudan", 19.62, 37.22],
+    ["Kassala", 15.45, 36.4],
+    ["Nyala", 12.05, 24.88],
+    ["El Obeid", 13.18, 30.22],
+    ["Wad Madani", 14.4, 33.52],
+    ["El Fasher", 13.63, 25.35],
+    ["Atbara", 17.7, 33.99],
+    ["Dongola", 19.17, 30.48],
+    ["Kosti", 13.16, 32.66],
+  ],
+  MR: [
+    ["Nouakchott", 18.08, -15.97],
+    ["Nouadhibou", 20.93, -17.03],
+    ["Kiffa", 16.62, -11.4],
+    ["Atar", 20.52, -13.05],
+    ["Rosso", 16.51, -15.81],
+    ["Zouerate", 22.68, -12.46],
+    ["Kaedi", 16.15, -13.51],
+    ["Aleg", 17.05, -13.91],
+    ["Ayoun el Atrous", 16.67, -9.62],
+    ["Nema", 16.62, -7.26],
+  ],
+  BJ: [
+    ["Porto-Novo", 6.5, 2.6],
+    ["Cotonou", 6.37, 2.39],
+    ["Parakou", 9.34, 2.63],
+    ["Abomey-Calavi", 6.45, 2.35],
+    ["Djougou", 9.71, 1.67],
+    ["Bohicon", 7.18, 2.07],
+    ["Natitingou", 10.3, 1.38],
+    ["Ouidah", 6.37, 2.09],
+    ["Kandi", 11.13, 2.94],
+    ["Lokossa", 6.64, 1.72],
+  ],
+  BF: [
+    ["Ouagadougou", 12.37, -1.52],
+    ["Bobo-Dioulasso", 11.18, -4.3],
+    ["Koudougou", 12.25, -2.36],
+    ["Banfora", 10.63, -4.76],
+    ["Ouahigouya", 13.58, -2.42],
+    ["Dedougou", 12.46, -3.46],
+    ["Fada Ngourma", 12.06, 0.35],
+    ["Kaya", 13.09, -1.08],
+    ["Dori", 14.03, -0.03],
+    ["Tenkodogo", 11.78, -0.37],
+  ],
+  CV: [
+    ["Praia", 14.93, -23.51],
+    ["Mindelo", 16.89, -24.99],
+    ["Santa Maria", 16.6, -22.9],
+    ["Assomada", 15.1, -23.68],
+    ["Espargos", 16.75, -22.94],
+    ["Sal Rei", 16.18, -22.92],
+    ["Tarrafal", 15.28, -23.75],
+    ["Sao Filipe", 14.89, -24.5],
+    ["Porto Novo", 17.02, -25.06],
+    ["Pedra Badejo", 15.14, -23.54],
+  ],
+  CI: [
+    ["Yamoussoukro", 6.83, -5.29],
+    ["Abidjan", 5.36, -4.01],
+    ["Bouake", 7.69, -5.03],
+    ["Daloa", 6.88, -6.45],
+    ["San-Pedro", 4.75, -6.64],
+    ["Korhogo", 9.46, -5.63],
+    ["Man", 7.41, -7.55],
+    ["Gagnoa", 6.13, -5.95],
+    ["Abengourou", 6.73, -3.5],
+    ["Odienne", 9.51, -7.56],
+    ["Bondoukou", 8.04, -2.8],
+    ["Grand-Bassam", 5.2, -3.74],
+  ],
+  GM: [
+    ["Banjul", 13.45, -16.58],
+    ["Serekunda", 13.44, -16.68],
+    ["Brikama", 13.27, -16.65],
+    ["Bakau", 13.48, -16.68],
+    ["Farafenni", 13.57, -15.6],
+    ["Lamin", 13.34, -16.64],
+    ["Basse Santa Su", 13.31, -14.21],
+    ["Janjanbureh", 13.54, -14.77],
+    ["Kerewan", 13.49, -16.09],
+    ["Soma", 13.43, -15.53],
+  ],
+  GH: [
+    ["Accra", 5.6, -0.19],
+    ["Kumasi", 6.69, -1.62],
+    ["Tamale", 9.4, -0.84],
+    ["Takoradi", 4.9, -1.76],
+    ["Cape Coast", 5.11, -1.25],
+    ["Sunyani", 7.34, -2.33],
+    ["Ho", 6.6, 0.47],
+    ["Koforidua", 6.09, -0.26],
+    ["Bolgatanga", 10.79, -0.85],
+    ["Wa", 10.06, -2.51],
+    ["Tema", 5.67, 0.02],
+    ["Techiman", 7.59, -1.94],
+  ],
+  GN: [
+    ["Conakry", 9.64, -13.58],
+    ["Nzerekore", 7.76, -8.82],
+    ["Kankan", 10.38, -9.31],
+    ["Kindia", 10.06, -12.87],
+    ["Labe", 11.32, -12.29],
+    ["Boke", 10.94, -14.3],
+    ["Mamou", 10.38, -12.09],
+    ["Faranah", 10.04, -10.74],
+    ["Siguiri", 11.42, -9.17],
+    ["Kissidougou", 9.19, -10.1],
+  ],
+  GW: [
+    ["Bissau", 11.86, -15.6],
+    ["Bafata", 12.17, -14.66],
+    ["Gabu", 12.28, -14.22],
+    ["Cacheu", 12.28, -16.17],
+    ["Bolama", 11.58, -15.47],
+    ["Catio", 11.28, -15.25],
+    ["Mansoa", 12.08, -15.32],
+    ["Buba", 11.59, -14.99],
+    ["Farim", 12.49, -15.22],
+    ["Bissora", 12.22, -15.44],
+  ],
+  LR: [
+    ["Monrovia", 6.3, -10.8],
+    ["Gbarnga", 6.99, -9.47],
+    ["Buchanan", 5.88, -10.05],
+    ["Kakata", 6.53, -10.35],
+    ["Harper", 4.38, -7.72],
+    ["Voinjama", 8.42, -9.75],
+    ["Zwedru", 6.07, -8.13],
+    ["Greenville", 5.01, -9.04],
+    ["Robertsport", 6.75, -11.37],
+    ["Sanniquellie", 7.36, -8.71],
+  ],
+  ML: [
+    ["Bamako", 12.64, -8.0],
+    ["Sikasso", 11.32, -5.67],
+    ["Mopti", 14.49, -4.2],
+    ["Koutiala", 12.39, -5.46],
+    ["Segou", 13.43, -6.26],
+    ["Kayes", 14.45, -11.44],
+    ["Gao", 16.27, -0.04],
+    ["Timbuktu", 16.77, -3.01],
+    ["Kidal", 18.44, 1.41],
+    ["Djenne", 13.91, -4.55],
+    ["Kati", 12.74, -8.07],
+  ],
+  NE: [
+    ["Niamey", 13.51, 2.11],
+    ["Zinder", 13.81, 8.99],
+    ["Maradi", 13.5, 7.1],
+    ["Agadez", 16.97, 7.99],
+    ["Tahoua", 14.89, 5.27],
+    ["Dosso", 13.05, 3.19],
+    ["Diffa", 13.32, 12.61],
+    ["Tillaberi", 14.21, 1.45],
+    ["Arlit", 18.74, 7.39],
+    ["Birni Nkonni", 13.8, 5.25],
+  ],
+  NG: [
+    ["Abuja", 9.08, 7.4],
+    ["Lagos", 6.52, 3.38],
+    ["Kano", 12.0, 8.52],
+    ["Ibadan", 7.38, 3.95],
+    ["Port Harcourt", 4.82, 7.05],
+    ["Benin City", 6.34, 5.63],
+    ["Kaduna", 10.52, 7.44],
+    ["Enugu", 6.44, 7.5],
+    ["Maiduguri", 11.85, 13.16],
+    ["Jos", 9.9, 8.86],
+    ["Ilorin", 8.5, 4.55],
+    ["Calabar", 4.95, 8.32],
+    ["Owerri", 5.48, 7.03],
+    ["Sokoto", 13.06, 5.24],
+    ["Abeokuta", 7.16, 3.35],
+    ["Warri", 5.52, 5.75],
+    ["Yola", 9.21, 12.46],
+    ["Akure", 7.25, 5.19],
+    ["Uyo", 5.04, 7.93],
+    ["Makurdi", 7.74, 8.52],
+    ["Lokoja", 7.8, 6.74],
+    ["Minna", 9.61, 6.55],
+  ],
+  SN: [
+    ["Dakar", 14.72, -17.47],
+    ["Touba", 14.85, -15.88],
+    ["Thies", 14.79, -16.93],
+    ["Saint-Louis", 16.02, -16.5],
+    ["Kaolack", 14.15, -16.08],
+    ["Ziguinchor", 12.58, -16.27],
+    ["Tambacounda", 13.77, -13.67],
+    ["Kolda", 12.89, -14.94],
+    ["Mbour", 14.42, -16.97],
+    ["Louga", 15.62, -16.22],
+    ["Matam", 15.66, -13.26],
+    ["Kedougou", 12.56, -12.17],
+  ],
+  SL: [
+    ["Freetown", 8.48, -13.23],
+    ["Bo", 7.96, -11.74],
+    ["Kenema", 7.88, -11.19],
+    ["Makeni", 8.89, -12.04],
+    ["Koidu", 8.64, -10.97],
+    ["Lunsar", 8.69, -12.53],
+    ["Port Loko", 8.77, -12.79],
+    ["Waterloo", 8.34, -13.07],
+    ["Kabala", 9.59, -11.55],
+    ["Bonthe", 7.53, -12.5],
+  ],
+  TG: [
+    ["Lome", 6.13, 1.22],
+    ["Sokode", 8.98, 1.14],
+    ["Kara", 9.55, 1.19],
+    ["Kpalime", 6.9, 0.63],
+    ["Atakpame", 7.53, 1.12],
+    ["Dapaong", 10.86, 0.21],
+    ["Tsevie", 6.43, 1.21],
+    ["Aneho", 6.23, 1.59],
+    ["Bassar", 9.25, 0.78],
+    ["Mango", 10.36, 0.47],
+  ],
+  BI: [
+    ["Gitega", -3.43, 29.92],
+    ["Bujumbura", -3.38, 29.36],
+    ["Muyinga", -2.85, 30.34],
+    ["Ngozi", -2.91, 29.83],
+    ["Ruyigi", -3.48, 30.25],
+    ["Kayanza", -2.92, 29.63],
+    ["Bururi", -3.95, 29.62],
+    ["Makamba", -4.13, 29.8],
+    ["Rumonge", -3.97, 29.44],
+    ["Cibitoke", -2.89, 29.12],
+  ],
+  DJ: [
+    ["Djibouti", 11.59, 43.15],
+    ["Ali Sabieh", 11.16, 42.71],
+    ["Tadjoura", 11.79, 42.88],
+    ["Obock", 11.97, 43.29],
+    ["Dikhil", 11.1, 42.37],
+    ["Arta", 11.53, 42.85],
+  ],
+  ER: [
+    ["Asmara", 15.34, 38.93],
+    ["Massawa", 15.61, 39.45],
+    ["Keren", 15.78, 38.45],
+    ["Assab", 13.01, 42.74],
+    ["Mendefera", 14.89, 38.82],
+    ["Barentu", 15.11, 37.59],
+    ["Adi Keyh", 14.84, 39.38],
+    ["Dekemhare", 15.07, 39.05],
+    ["Nakfa", 16.66, 38.45],
+    ["Teseney", 15.11, 36.65],
+  ],
+  ET: [
+    ["Addis Ababa", 9.03, 38.74],
+    ["Dire Dawa", 9.59, 41.86],
+    ["Mekelle", 13.5, 39.47],
+    ["Gondar", 12.6, 37.47],
+    ["Bahir Dar", 11.59, 37.39],
+    ["Hawassa", 7.06, 38.48],
+    ["Jimma", 7.67, 36.83],
+    ["Adama", 8.54, 39.27],
+    ["Dessie", 11.13, 39.64],
+    ["Harar", 9.31, 42.12],
+    ["Jijiga", 9.35, 42.8],
+    ["Arba Minch", 6.03, 37.55],
+    ["Lalibela", 12.03, 39.04],
+    ["Axum", 14.12, 38.72],
+  ],
+  KE: [
+    ["Nairobi", -1.29, 36.82],
+    ["Mombasa", -4.04, 39.67],
+    ["Kisumu", -0.09, 34.77],
+    ["Nakuru", -0.3, 36.07],
+    ["Eldoret", 0.51, 35.27],
+    ["Nyeri", -0.42, 36.95],
+    ["Malindi", -3.22, 40.12],
+    ["Garissa", -0.45, 39.65],
+    ["Lamu", -2.27, 40.9],
+    ["Kitale", 1.02, 35.0],
+    ["Meru", 0.05, 37.65],
+    ["Machakos", -1.52, 37.26],
+    ["Kakamega", 0.28, 34.75],
+    ["Lodwar", 3.12, 35.6],
+    ["Wajir", 1.75, 40.06],
+    ["Marsabit", 2.33, 37.99],
+    ["Naivasha", -0.72, 36.43],
+    ["Thika", -1.03, 37.07],
+    ["Kericho", -0.37, 35.28],
+  ],
+  RW: [
+    ["Kigali", -1.95, 30.06],
+    ["Huye", -2.6, 29.74],
+    ["Musanze", -1.5, 29.63],
+    ["Rubavu", -1.7, 29.26],
+    ["Muhanga", -2.08, 29.76],
+    ["Rwamagana", -1.95, 30.43],
+    ["Karongi", -2.06, 29.35],
+    ["Gicumbi", -1.58, 30.07],
+    ["Nyagatare", -1.3, 30.33],
+    ["Rusizi", -2.48, 28.91],
+  ],
+  SO: [
+    ["Mogadishu", 2.05, 45.32],
+    ["Hargeisa", 9.56, 44.06],
+    ["Kismayo", -0.36, 42.55],
+    ["Berbera", 10.44, 45.01],
+    ["Bosaso", 11.28, 49.18],
+    ["Garowe", 8.41, 48.48],
+    ["Baidoa", 3.12, 43.65],
+    ["Beledweyne", 4.74, 45.2],
+    ["Galkayo", 6.77, 47.43],
+    ["Merca", 1.72, 44.77],
+    ["Burao", 9.52, 45.53],
+  ],
+  SS: [
+    ["Juba", 4.86, 31.57],
+    ["Wau", 7.7, 28.0],
+    ["Malakal", 9.53, 31.66],
+    ["Yei", 4.09, 30.68],
+    ["Bor", 6.21, 31.56],
+    ["Aweil", 8.77, 27.4],
+    ["Rumbek", 6.8, 29.68],
+    ["Torit", 4.41, 32.57],
+    ["Bentiu", 9.23, 29.83],
+    ["Yambio", 4.57, 28.4],
+    ["Nimule", 3.6, 32.06],
+  ],
+  UG: [
+    ["Kampala", 0.35, 32.58],
+    ["Entebbe", 0.05, 32.46],
+    ["Gulu", 2.77, 32.3],
+    ["Mbarara", -0.61, 30.65],
+    ["Jinja", 0.42, 33.2],
+    ["Mbale", 1.08, 34.18],
+    ["Fort Portal", 0.66, 30.27],
+    ["Arua", 3.02, 30.91],
+    ["Lira", 2.25, 32.9],
+    ["Masaka", -0.34, 31.73],
+    ["Kabale", -1.25, 29.99],
+    ["Soroti", 1.71, 33.61],
+    ["Kasese", 0.18, 30.08],
+    ["Moroto", 2.53, 34.66],
+    ["Kitgum", 3.28, 32.89],
+    ["Hoima", 1.43, 31.35],
+  ],
+  CM: [
+    ["Yaounde", 3.87, 11.52],
+    ["Douala", 4.05, 9.77],
+    ["Garoua", 9.3, 13.4],
+    ["Bamenda", 5.96, 10.15],
+    ["Maroua", 10.59, 14.32],
+    ["Bafoussam", 5.48, 10.42],
+    ["Ngaoundere", 7.32, 13.58],
+    ["Bertoua", 4.58, 13.68],
+    ["Limbe", 4.02, 9.2],
+    ["Kribi", 2.94, 9.91],
+    ["Ebolowa", 2.9, 11.15],
+    ["Buea", 4.16, 9.24],
+    ["Kumba", 4.64, 9.45],
+    ["Foumban", 5.72, 10.9],
+  ],
+  CF: [
+    ["Bangui", 4.36, 18.56],
+    ["Bimbo", 4.33, 18.52],
+    ["Berberati", 4.26, 15.79],
+    ["Bambari", 5.77, 20.67],
+    ["Bouar", 5.95, 15.6],
+    ["Bossangoa", 6.49, 17.45],
+    ["Bria", 6.54, 21.99],
+    ["Kaga-Bandoro", 6.99, 19.18],
+    ["Mbaiki", 3.87, 17.99],
+    ["Obo", 5.4, 26.49],
+  ],
+  TD: [
+    ["Ndjamena", 12.13, 15.05],
+    ["Moundou", 8.57, 16.08],
+    ["Sarh", 9.15, 18.39],
+    ["Abeche", 13.83, 20.83],
+    ["Kelo", 9.31, 15.8],
+    ["Koumra", 8.91, 17.55],
+    ["Pala", 9.37, 14.91],
+    ["Am Timan", 11.03, 20.28],
+    ["Bongor", 10.28, 15.37],
+    ["Mongo", 12.18, 18.69],
+    ["Faya-Largeau", 17.93, 19.11],
+  ],
+  CG: [
+    ["Brazzaville", -4.27, 15.28],
+    ["Pointe-Noire", -4.78, 11.86],
+    ["Dolisie", -4.2, 12.67],
+    ["Nkayi", -4.18, 13.29],
+    ["Impfondo", 1.62, 18.07],
+    ["Ouesso", 1.62, 16.05],
+    ["Owando", -0.48, 15.9],
+    ["Madingou", -4.15, 13.55],
+    ["Sibiti", -3.68, 13.35],
+    ["Kinkala", -4.36, 14.76],
+  ],
+  GQ: [
+    ["Malabo", 3.75, 8.78],
+    ["Bata", 1.86, 9.77],
+    ["Ebebiyin", 2.15, 11.34],
+    ["Mongomo", 1.63, 11.31],
+    ["Luba", 3.46, 8.55],
+    ["Evinayong", 1.44, 10.57],
+    ["Mbini", 1.58, 9.62],
+    ["Annobon", -1.43, 5.63],
+  ],
+  GA: [
+    ["Libreville", 0.42, 9.47],
+    ["Port-Gentil", -0.72, 8.78],
+    ["Franceville", -1.63, 13.58],
+    ["Oyem", 1.6, 11.58],
+    ["Moanda", -1.57, 13.2],
+    ["Lambarene", -0.7, 10.24],
+    ["Tchibanga", -2.85, 11.03],
+    ["Mouila", -1.87, 11.06],
+    ["Koulamoutou", -1.13, 12.47],
+    ["Makokou", 0.57, 12.87],
+    ["Bitam", 2.08, 11.5],
+  ],
+  ST: [
+    ["Sao Tome", 0.34, 6.73],
+    ["Santo Antonio", 1.64, 7.42],
+    ["Neves", 0.36, 6.55],
+    ["Trindade", 0.28, 6.66],
+    ["Santana", 0.28, 6.74],
+    ["Guadalupe", 0.37, 6.65],
+    ["Porto Alegre", 0.04, 6.52],
+  ],
 };
 
 const ICONS = {
   sunny:
     '<svg viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2"><circle cx="12" cy="12" r="4" fill="#FFD700"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+  partly:
+    '<svg viewBox="0 0 24 24" fill="none"><circle cx="8.5" cy="8.5" r="4" fill="#FFD700" stroke="#FFD700" stroke-width="1.5"/><path d="M8.5 1.5v1.5M1.5 8.5H3M3.6 3.6l1 1M13.4 3.6l-1 1" stroke="#FFD700" stroke-width="1.5" stroke-linecap="round"/><path transform="translate(2.5 5) scale(.8)" d="M7 18a5 5 0 1 1 .9-9.92A6 6 0 0 1 19.5 10 3.5 3.5 0 0 1 18 17H7z" fill="#fff"/></svg>',
   cloudy:
     '<svg viewBox="0 0 24 24" fill="#fff"><path d="M7 18a5 5 0 1 1 .9-9.92A6 6 0 0 1 19.5 10 3.5 3.5 0 0 1 18 17H7z"/></svg>',
   rain: '<svg viewBox="0 0 24 24" fill="#fff"><path d="M7 15a5 5 0 1 1 .9-9.92A6 6 0 0 1 19.5 7 3.5 3.5 0 0 1 18 14H7z"/><path d="M8 18l-1 3M13 18l-1 3M18 18l-1 3" stroke="#38bdf8" stroke-width="2"/></svg>',
@@ -470,23 +974,21 @@ const ICONS = {
     '<svg viewBox="0 0 24 24" fill="#FFD700"><path d="M7 14a5 5 0 1 1 .9-9.92A6 6 0 0 1 19.5 6 3.5 3.5 0 0 1 18 13H7z"/><path d="M13 12l-3 5h4l-3 5" stroke="#FFD700" stroke-width="2" fill="none"/></svg>',
 };
 
-function getWeatherInfo(code) {
-  if (code === 0 || code === 1)
-    return { label: "Sunny", bg: "bg-sunny", icon: ICONS.sunny, effect: "sun" };
-  if (code === 2)
-    return {
-      label: "Partly Cloudy",
-      bg: "bg-cloudy",
-      icon: ICONS.cloudy,
-      effect: "cloud",
-    };
-  if (code === 3)
-    return {
-      label: "Cloudy",
-      bg: "bg-cloudy",
-      icon: ICONS.cloudy,
-      effect: "cloud",
-    };
+function getWeatherInfo(code, cloud) {
+  if (code <= 3) {
+    // Use the real cloud cover % when we have it, otherwise fall back to the weather code
+    let level;
+    if (typeof cloud === "number")
+      level = cloud < 15 ? 0 : cloud < 40 ? 1 : cloud < 65 ? 2 : cloud < 88 ? 3 : 4;
+    else level = [0, 1, 2, 4][code];
+    return [
+      { label: "Sunny", bg: "bg-sunny", icon: ICONS.sunny, effect: "sun" },
+      { label: "Mostly Sunny", bg: "bg-sunny", icon: ICONS.partly, effect: "partly" },
+      { label: "Partly Cloudy", bg: "bg-cloudy", icon: ICONS.partly, effect: "partly" },
+      { label: "Mostly Cloudy", bg: "bg-cloudy", icon: ICONS.partly, effect: "partly" },
+      { label: "Cloudy", bg: "bg-cloudy", icon: ICONS.cloudy, effect: "cloud" },
+    ][level];
+  }
   if (code === 45 || code === 48)
     return { label: "Foggy", bg: "bg-fog", icon: ICONS.fog, effect: "fog" };
   if (code === 51 || code === 53 || code === 55)
@@ -558,6 +1060,7 @@ function setEffect(effect) {
     sun.className = "sun-anim show";
     [c1, c2, c3].forEach((c) => (c.style.display = "none"));
   }
+  if (effect === "partly") sun.className = "sun-anim show";
   if (effect === "thunder") light.className = "lightning show";
   if (effect === "fog") [c1, c2, c3].forEach((c) => (c.style.opacity = "1"));
 }
@@ -600,7 +1103,8 @@ async function fetchWeather(lat, lon, displayName, countryName, isLive = true) {
   if (!isLive) document.body.classList.add("is-offline");
   else document.body.classList.remove("is-offline");
 
-  let code = 61,
+  let cloud,
+    code = 61,
     temp = 18,
     wind = 22,
     hum = 86,
@@ -611,10 +1115,11 @@ async function fetchWeather(lat, lon, displayName, countryName, isLive = true) {
   if (isLive) {
     try {
       // THIS IS WHAT GETS TODAY + TOMORROW + 7 DAYS - forecast_days=7 + daily=
-      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&forecast_days=7&wind_speed_unit=kmh&timezone=auto`;
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m,cloud_cover&hourly=temperature_2m,weather_code,cloud_cover&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&forecast_days=7&wind_speed_unit=kmh&timezone=auto`;
       const res = await fetch(url);
       const d = await res.json();
       code = d.current.weather_code;
+      cloud = d.current.cloud_cover;
       temp = Math.round(d.current.temperature_2m);
       wind = Math.round(d.current.wind_speed_10m);
       hum = d.current.relative_humidity_2m;
@@ -624,6 +1129,7 @@ async function fetchWeather(lat, lon, displayName, countryName, isLive = true) {
         .map((t, i) => ({
           time: t.slice(11, 16),
           code: d.hourly.weather_code[i],
+          cloud: d.hourly.cloud_cover[i],
           temp: Math.round(d.hourly.temperature_2m[i]),
         }));
       dailyData = d.daily;
@@ -655,7 +1161,7 @@ async function fetchWeather(lat, lon, displayName, countryName, isLive = true) {
     }
   }
 
-  const info = getWeatherInfo(code);
+  const info = getWeatherInfo(code, cloud);
   document.getElementById("weatherBg").className = "weather-bg " + info.bg;
   setEffect(info.effect);
   document.getElementById("bigIcon").innerHTML = info.icon;
@@ -668,23 +1174,11 @@ async function fetchWeather(lat, lon, displayName, countryName, isLive = true) {
   document.getElementById("humVal").textContent = hum + "%";
   document.getElementById("hours").innerHTML = hoursData
     .map((h) => {
-      const hi = getWeatherInfo(h.code);
+      const hi = getWeatherInfo(h.code, h.cloud);
       return `<div class="hour"><span>${h.time}</span><b>${h.temp}°C</b>${hi.icon}<span>${hi.label}</span></div>`;
     })
     .join("");
   render7Days(dailyData, displayName, countryName);
-
-  let tip = "";
-  if (info.label === "Raining")
-    tip = `Raining in ${displayName} - DON'T water crops today!`;
-  else if (info.label === "Sunny")
-    tip = `Sunny in ${displayName} - Water crops early morning. Good for drying.`;
-  else if (info.label === "Thunderstorm")
-    tip = `Thunderstorm in ${displayName} - Stay indoors, protect livestock.`;
-  else if (info.label === "Snowing")
-    tip = `Cold in ${displayName} - Protect crops from frost.`;
-  else tip = `${info.label} in ${displayName} - Good day for farming.`;
-  document.getElementById("farmText").textContent = tip;
 }
 
 function getFromSelect() {
@@ -699,18 +1193,52 @@ function getFromSelect() {
   fetchWeather(lat, lon, cityName, countryName, true);
 }
 
+function countryNameFor(cc, fallback) {
+  const opt = document.querySelector(`#country option[value="${cc}"]`);
+  return opt ? opt.text : fallback || "Africa";
+}
+
+// Turn GPS coordinates into a place name (e.g. Johannesburg)
+async function placeNameFor(lat, lon) {
+  try {
+    const r = await fetch(
+      `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=en`,
+    );
+    const j = await r.json();
+    const name = j.city || j.locality || j.principalSubdivision;
+    if (name)
+      return {
+        name,
+        country: countryNameFor(j.countryCode, j.countryName),
+      };
+  } catch (e) {}
+  // Fallback: nearest city from our own list (within 60 km)
+  let best = null,
+    bestDist = Infinity;
+  for (const cc in DATA) {
+    for (const c of DATA[cc]) {
+      const dy = (c[1] - lat) * 111;
+      const dx = (c[2] - lon) * 111 * Math.cos((lat * Math.PI) / 180);
+      const d = Math.sqrt(dx * dx + dy * dy);
+      if (d < bestDist) {
+        bestDist = d;
+        best = { name: c[0], country: countryNameFor(cc) };
+      }
+    }
+  }
+  if (best && bestDist < 60) return best;
+  return { name: "Your Location", country: "Africa" };
+}
+
 function useMyLocation() {
   if (!navigator.geolocation)
     return fetchWeather(-17.82, 31.05, "Harare", "Zimbabwe", false);
   navigator.geolocation.getCurrentPosition(
-    (pos) =>
-      fetchWeather(
-        pos.coords.latitude,
-        pos.coords.longitude,
-        "Your Location",
-        "SADC",
-        true,
-      ),
+    async (pos) => {
+      const { latitude, longitude } = pos.coords;
+      const place = await placeNameFor(latitude, longitude);
+      fetchWeather(latitude, longitude, place.name, place.country, true);
+    },
     () => fetchWeather(-17.82, 31.05, "Harare", "Zimbabwe", false),
   );
 }
@@ -752,13 +1280,13 @@ async function loadGrid() {
     const lats = list.map((c) => c[1]).join(",");
     const lons = list.map((c) => c[2]).join(",");
     const r = await fetch(
-      `https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code,wind_speed_10m,relative_humidity_2m&wind_speed_unit=kmh&timezone=auto`,
+      `https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code,wind_speed_10m,relative_humidity_2m,cloud_cover&wind_speed_unit=kmh&timezone=auto`,
     );
     const json = await r.json();
     if (token !== gridToken) return; // user switched country meanwhile
     const results = Array.isArray(json) ? json : [json];
     results.forEach((d, i) => {
-      const info = getWeatherInfo(d.current.weather_code);
+      const info = getWeatherInfo(d.current.weather_code, d.current.cloud_cover);
       document.getElementById(`t-${i}`).textContent =
         Math.round(d.current.temperature_2m) + "°C";
       document.getElementById(`p-${i}`).textContent = info.label;
@@ -784,35 +1312,56 @@ document.getElementById("country").addEventListener("change", loadGrid);
 async function searchPlace() {
   const q = document.getElementById("placeSearch").value.trim();
   const box = document.getElementById("searchResults");
-  const sel = document.getElementById("country");
-  const cc = sel.value;
-  const countryName = sel.options[sel.selectedIndex].text;
+  const selectedCC = document.getElementById("country").value;
   box.innerHTML = "";
   if (q.length < 2) return;
-  box.textContent = "Searching...";
+  const say = (t) => {
+    box.innerHTML = "";
+    const m = document.createElement("div");
+    m.className = "sr-msg";
+    m.textContent = t;
+    box.appendChild(m);
+  };
+  say("Searching...");
   try {
+    // Search the whole world, then keep only African places (country codes from DATA)
     const r = await fetch(
-      `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=10&language=en&format=json&countryCode=${cc}`,
+      `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=100&language=en&format=json`,
     );
     const j = await r.json();
     box.innerHTML = "";
-    if (!j.results || !j.results.length) {
-      box.textContent = "No place found in " + countryName + ". Check the spelling.";
+    const found = (j.results || [])
+      .filter(
+        (p) =>
+          DATA[(p.country_code || "").toUpperCase()] &&
+          !(p.feature_code || "").startsWith("AIR"), // skip airports, air bases, heliports
+      )
+      // selected country first, then towns and cities before other features
+      .sort(
+        (a, b) =>
+          (b.country_code === selectedCC) - (a.country_code === selectedCC) ||
+          (b.feature_code || "").startsWith("PPL") -
+            (a.feature_code || "").startsWith("PPL"),
+      )
+      .slice(0, 10);
+    if (!found.length) {
+      say("No place found in Africa. Check the spelling.");
       return;
     }
-    j.results.forEach((p) => {
+    found.forEach((p) => {
       const b = document.createElement("button");
       b.className = "sr-item";
-      b.textContent = p.name + (p.admin1 ? ", " + p.admin1 : "") + ", " + countryName;
+      b.textContent =
+        p.name + (p.admin1 ? ", " + p.admin1 : "") + ", " + p.country;
       b.onclick = () => {
         box.innerHTML = "";
-        fetchWeather(p.latitude, p.longitude, p.name, countryName, true);
+        fetchWeather(p.latitude, p.longitude, p.name, p.country, true);
         document.getElementById("resultBox").scrollIntoView({ behavior: "smooth" });
       };
       box.appendChild(b);
     });
   } catch (e) {
-    box.textContent = "Search needs an internet connection.";
+    say("Search needs an internet connection.");
   }
 }
 

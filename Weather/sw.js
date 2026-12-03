@@ -1,4 +1,4 @@
-const CACHE = "sadc-weather-v2";
+const CACHE = "africa-weather-v2";
 const FILES = [
   "/index.html",
   "/style.css",
