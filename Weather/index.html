@@ -3,11 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Africa Weather - Live Weather for All 54 African Countries</title>
-    <link rel="icon" type="image/png" href="imgs/logo.png" />
+    <title>Africa Weather</title>
+    <link rel="icon" type="image/png" href="imgs/favicon.png" />
+    <link rel="apple-touch-icon" href="imgs/apple-touch-icon.png" />
     <link rel="stylesheet" href="style.css" />
     <link rel="manifest" href="manifest.json" />
-    <meta name="theme-color" content="#0284c7" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#16a34a" />
   </head>
   <body>
     <nav>
@@ -86,19 +89,7 @@
         </a>
       </div>
       <div style="display: flex; gap: 8px; align-items: center">
-        <button
-          class="mode"
-          id="installBtn"
-          style="
-            display: none;
-            background: #0284c7;
-            color: #fff;
-            border-color: #0284c7;
-          "
-          onclick="installApp()"
-        >
-          Install App
-        </button>
+        <button class="mode btn-install" id="installBtn" onclick="installApp()">Install App</button>
         <button class="mode" id="modeBtn" onclick="toggleMode()">
           <svg
             class="icon-sm"
@@ -136,7 +127,8 @@
       </span>
       <h1>Africa Weather</h1>
       <p>
-        Live weather for all 54 African countries and their cities. Background changes with real weather.
+        Live weather for all 54 African countries and their cities. Background
+        changes with real weather.
       </p>
 
       <div class="controls">
@@ -236,9 +228,20 @@
 
       <div class="search-wrap">
         <div class="search-row">
-          <input id="placeSearch" type="text" placeholder="Search any town or city in Africa, e.g. Cairo or Chimanimani" autocomplete="off" />
+          <input
+            id="placeSearch"
+            type="text"
+            placeholder="Search any town or city in Africa, e.g. Cairo or Chimanimani"
+            autocomplete="off"
+          />
           <button class="btn btn-show" onclick="searchPlace()">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+            <svg
+              class="icon-sm"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="white"
+              stroke-width="2"
+            >
               <circle cx="11" cy="11" r="7" />
               <path d="M21 21l-4.3-4.3" />
             </svg>
@@ -338,23 +341,12 @@
 
     <script src="script.js"></script>
     <script>
-      let deferredPrompt;
-      window.addEventListener("beforeinstallprompt", (e) => {
-        e.preventDefault();
-        deferredPrompt = e;
-        document.getElementById("installBtn").style.display = "flex";
-      });
-      function installApp() {
-        if (deferredPrompt) {
-          deferredPrompt.prompt();
-          deferredPrompt.userChoice.then(() => {
-            deferredPrompt = null;
-            document.getElementById("installBtn").style.display = "none";
-          });
-        }
-      }
+      window.APP_INSTALL = { name: "Africa Weather", apk: "africancountriesweather.apk" };
+    </script>
+    <script src="install.js"></script>
+    <script>
       if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("sw.js");
+        window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
       }
     </script>
   </body>
